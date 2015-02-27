@@ -6,6 +6,11 @@ $ npm install bcrypt --save
 
 If you have issues installing this module, go see the dependencies over at [ncb000gt/node.bcrypt.js](https://github.com/ncb000gt/node.bcrypt.js/#dependencies). I suggest you try getting this working before using an alternative method. Who knows, it might just further enlighten you as a developer.
 
+**All that's required for Ubuntu**
+```bash
+$ sudo apt-get install build-essential
+```
+
 ### Alternatives
 
  - [shaneGirish/bcrypt-nodejs](https://github.com/shaneGirish/bcrypt-nodejs)
