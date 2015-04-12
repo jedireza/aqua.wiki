@@ -64,26 +64,7 @@ var config = {
 
 ## Other configuration changes
 
-You'll need to update your `/config.js` file and let the port be defined by the environment variable Heroku provides. We just need to add the `production` key like so:
-
-```js
-// ...
-var config = {
-    // ...
-    port: {
-        web: {
-            $filter: 'env',
-            test: 9000,
-            production: process.env.PORT,
-            $default: 8000
-        }
-    },
-    // ...
-};
-// ...
-```
-
-You'll also need to change your `/manifest.js` file and remove the `host` key like so:
+You'll need to change your `/manifest.js` file and remove the `host` key like so:
 
 ```js
 // ...
