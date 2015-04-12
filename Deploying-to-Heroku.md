@@ -20,7 +20,7 @@ By default when you deploy to Heroku, it doesn't install `devDependencies`. But 
  - Move all the necessary dependencies from `devDependencies` into `dependencies`.
    - Not great when you like to have a distinct separation between what things are required to run the app vs what things are required during development and to compile the assets.
  - Stop `.gitignore`ing your `/node_modules` and `/public` directories and commit everything to your repo.
-   - This is a common practice and can help make your app more resilient to changes in modules you didn't expect or that contain breaking changes your app relies on.
+   - This is a common practice and can help make your app more resilient to changes in modules you didn't expect or that introduce breaking changes without following [semver](http://semver.org/) conventions.
  - Add a Heroku config variable `NPM_CONFIG_PRODUCTION=false` which will signal `npm` to install all dependencies, not just production dependencies.
    - This is kind of a lazy solution that allows us to keep our `devDependencies` separated but does leave us open to changes in other modules. Because Aqua is a boilerplate we chose not to commit dependencies to our repo and leave that decision up to you.
 
