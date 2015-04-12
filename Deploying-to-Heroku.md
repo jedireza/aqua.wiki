@@ -74,26 +74,6 @@ var config = {
 ```
 
 
-## Other changes
-
-You'll need to change your `/manifest.js` file and remove the `host` key from the object inside the `connections` array like so:
-
-```js
-// ...
-var manifest = {
-    // ...
-    connections: [{
-        port: Config.get('/port/web'),
-        labels: ['web']
-    }],
-    // ...
-};
-// ...
-```
-
-_Note: There is an issue with not having a host key defined. See [PR #4](https://github.com/jedireza/aqua/pull/4) for details._
-
-
 ## Use the Force
 
 We hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
