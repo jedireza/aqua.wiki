@@ -40,6 +40,27 @@ For the live demo we used the MongoLab add-on.
 $ heroku addons:add mongolab
 ```
 
+If you choose a different database provider, just be sure to find the config variable that get's added to your app and update your `/config.js` file.
+
+```js
+// ...
+var config = {
+    // ...
+    hapiMongoModels: {
+        $filter: 'env',
+        production: {
+            mongodb: {
+                url: process.env.MONGOHQ_URL
+            },
+            autoIndex: false
+        },
+        // ...
+    },
+    // ...
+};
+// ...
+```
+
 
 ## Other configuration changes
 
