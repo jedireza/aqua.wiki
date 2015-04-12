@@ -98,7 +98,7 @@ var manifest = {
 // ...
 ```
 
-__Note: There is an issue with not having a host key defined. See PR #4 for details.__
+_Note: There is an issue with not having a host key defined. See [PR #4](https://github.com/jedireza/aqua/pull/4) for details._
 
 
 ## Use the Force
