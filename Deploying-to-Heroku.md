@@ -24,10 +24,7 @@ By default when you deploy to Heroku, it doesn't install `devDependencies`. But 
  - Add a Heroku config variable `NPM_CONFIG_PRODUCTION=false` which will signal `npm` to install all dependencies, not just production dependencies.
    - This is kind of a lazy solution that allows us to keep our `devDependencies` separated but does leave us open to changes in other modules. Because Aqua is a boilerplate we chose not to commit dependencies to our repo and leave that decision up to you.
 
-For the live demo of Aqua we chose to go with that latter option. By following these these instructions:
-https://devcenter.heroku.com/articles/nodejs-support#customizing-the-build-process
-
-We added a config var: `NPM_CONFIG_PRODUCTION=false`. You can do this via the `heroku` command line client or via the web interface.
+For the live demo of Aqua we chose to go with that latter option. By following these [these instructions](https://devcenter.heroku.com/articles/nodejs-support#customizing-the-build-process), we added a config var `NPM_CONFIG_PRODUCTION=false`. You can do this via the `heroku` command line client or via the web interface.
 
 Then we added a `postinstall` script to our `package.json` to run `$ gulp build` after all dependencies have been installed.
 
