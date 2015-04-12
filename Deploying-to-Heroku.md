@@ -1,6 +1,18 @@
 The goal of this page is to explain the changes you may need to make in order to deploy your Aqua app to Heroku.
 
 
+## Procfile
+
+Heroku uses a special file named `/Procfile` (no extension), that resides in the root of your project. For the live demo our `/Procfile` simply contains:
+
+```
+web: node server.js
+```
+
+You can read more about these here:
+https://devcenter.heroku.com/articles/procfile
+
+
 ## Dependencies and build files
 
 By default when you deploy to Heroku, it doesn't install `devDependencies`. But our client-side assets need to be compiled. And the compiling is done using some tools we keep in `devDependencies`. There are a few different approaches to get this working:
