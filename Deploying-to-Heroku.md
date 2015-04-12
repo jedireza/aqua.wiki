@@ -62,9 +62,9 @@ var config = {
 ```
 
 
-## Other configuration changes
+## Other changes
 
-You'll need to change your `/manifest.js` file and remove the `host` key like so:
+You'll need to change your `/manifest.js` file and remove the `host` key from the object inside the `connections` array like so:
 
 ```js
 // ...
