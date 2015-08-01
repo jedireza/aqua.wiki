@@ -70,6 +70,22 @@ var config = {
 // ...
 ```
 
+## Seeding your database
+
+The first time you deploy to Heroku you'll need to seed the database. You generally have two options here:
+
+  1. Import the data. See your database provider for details on how.
+  2. Run the setup script on your Heroku instance.
+
+### Running setup on Heroku
+
+From within your project's root folder run this command in your terminal:
+
+```bash
+$ heroku run npm run setup
+```
+
+Which is just like when you do it locally when setting up Aqua for the first time.
 
 ## Use the Force
 
