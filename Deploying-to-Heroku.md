@@ -85,7 +85,7 @@ From within your project's root folder run this command in your terminal:
 $ heroku run npm run setup
 ```
 
-Which is just like when you do it locally when setting up Aqua for the first time.
+Which is just like when you do it locally when setting up Aqua for the first time, just remotely on your Heroku instance.
 
 ## Use the Force
 
