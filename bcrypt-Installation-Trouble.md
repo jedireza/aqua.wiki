@@ -59,6 +59,6 @@ _One occurrence. Version numbers may be different._
 
 See that wasn't so hard. And now you know all this great stuff about `bcrypt`. :metal:
 
-### Use the Force
+## That's it
 
-I hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
+We hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
