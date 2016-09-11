@@ -22,6 +22,6 @@ Gmail may not allow access to non-Google apps citing security reasons. Change se
 
  - Switch to "Allow less secure apps: ON" which is Off by default
 
-### Use the Force
+## That's it
 
-I hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
+We hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
