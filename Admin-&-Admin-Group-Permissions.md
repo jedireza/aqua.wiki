@@ -41,6 +41,6 @@ Example: Let's say we have an Admin Group called `Support` and we let everyone i
 
 You should also familiarize yourself with the concepts of [Users, Roles & Groups](https://github.com/jedireza/aqua/wiki/Users,-Roles-&-Groups).
 
-### Use the Force
+## That's it
 
-I hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
+We hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
