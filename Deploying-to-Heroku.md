@@ -46,29 +46,10 @@ If you're committing your compiled assets to your repo, you may not need a `post
 For the live demo we used the MongoLab add-on.
 
 ```bash
-$ heroku addons:add mongolab
+$ heroku addons:create mongolab:sandbox
 ```
 
-If you choose a different database provider, just be sure to find the config variable that get's added to your app and update your `/config.js` file.
-
-```js
-// ...
-var config = {
-    // ...
-    hapiMongoModels: {
-        $filter: 'env',
-        production: {
-            mongodb: {
-                url: process.env.MONGOHQ_URL
-            },
-            autoIndex: false
-        },
-        // ...
-    },
-    // ...
-};
-// ...
-```
+If you choose a different database provider, just be sure to set the `MONGODB_URI` environment variable.
 
 ## Seeding your database
 
@@ -82,11 +63,12 @@ The first time you deploy to Heroku you'll need to seed the database. You genera
 From within your project's root folder run this command in your terminal:
 
 ```bash
-$ heroku run npm run setup
+$ heroku run npm run first-time-setup --app getframe
+# Running npm run first-time-setup on ⬢ getframe... up, run.9873
 ```
 
 Which is just like when you do it locally when setting up Aqua for the first time, just remotely on your Heroku instance.
 
-## Use the Force
+## That's it
 
 We hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
