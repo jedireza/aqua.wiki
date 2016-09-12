@@ -43,7 +43,7 @@ If you're committing your compiled assets to your repo, you may not need a `post
 
 ## MongoDB instance
 
-For the live demo we used the MongoLab add-on.
+For the live demo we used the mLab add-on.
 
 ```bash
 $ heroku addons:create mongolab:sandbox
