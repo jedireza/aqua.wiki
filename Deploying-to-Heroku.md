@@ -30,7 +30,7 @@ Then we added a `postinstall` script to our `package.json` to run `$ gulp build`
 
 ```js
 {
-  "name": "getaqua",
+  "name": "Aqua",
   "scripts": {
     // ...
     "postinstall": "gulp build"
