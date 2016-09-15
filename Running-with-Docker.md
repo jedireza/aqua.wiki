@@ -38,7 +38,7 @@ services:
 
 ### Step 3
 
-Change `config.js` to accept the MongoDB URI via environment variables:
+Change `config.js` to accept the MongoDB URI via environment variables in all cases:
 
 ```diff
             uri: {
