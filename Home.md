@@ -9,3 +9,4 @@
  - [[HTTP 403 forbidden when accessing API endpoints]]
  - [[bcrypt Installation Trouble]]
  - [[Issues using Gmail SMTP]]
+ - [[Running with Docker]]
