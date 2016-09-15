@@ -1,4 +1,4 @@
-You can __Dockerize__ your app with just a few changes.
+You can _Dockerize_ your app with just a few changes.
 
 ### Step 1
 
