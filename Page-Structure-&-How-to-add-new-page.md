@@ -20,5 +20,3 @@ The SPAs (single page apps) that have multiple routes, have a client-side router
  - https://github.com/jedireza/aqua/blob/master/client/pages/login/Routes.jsx
 
 So on the server, we only need to render the main payload and the client takes over once we render in the browser.
-
-I hope this helps.
