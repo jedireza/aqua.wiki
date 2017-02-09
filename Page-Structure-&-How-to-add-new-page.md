@@ -1,5 +1,3 @@
-# Here is a brief overview
-
 ## Server
 
 We're using hapi as the web server, so follow the trails in `./server.js`, `./server/*`.
