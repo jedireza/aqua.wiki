@@ -10,8 +10,8 @@ Possible solutions:
  - If you only want to disabled `CSRF` protection during development you could modify `manifest.js` to only include `crumb` when `NODE_ENV=production`.
  - You can see if a different configuration would work better for you; see the [`crumb` docs](https://github.com/hapijs/crumb).
 
-## Using Postman Without Disabling Crumb
-To use Postman without disabling crumb, take the following steps:
+## Using Postman
+To use Postman, take the following steps:
 
 1. Install [Postman](https://www.getpostman.com) and [Postman Interceptor](https://www.getpostman.com/docs/capture)
 
