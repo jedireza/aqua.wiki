@@ -22,6 +22,22 @@ Gmail may not allow access to non-Google apps citing security reasons. Change se
 
  - Switch to "Allow less secure apps: ON" which is Off by default
 
+### Potential Cause #4
+per: https://stackoverflow.com/questions/25693280/nodemailer-with-gmail-service-not-working-on-heroku
+
+Google blocked your sign in to use the mailing features due to unknown device (location).
+
+A few step to verify this:
+
+Start your server locally and sends the email.
+Check your account alerts for unknown sign in.
+
+This can be temporally resolved by: https://accounts.google.com/DisplayUnlockCaptcha
+
+More permanent resolution would be to change your password to a stronger level:
+
+upper case letter + lower case letter + special symbols + numbers
+
 ## That's it
 
 We hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
